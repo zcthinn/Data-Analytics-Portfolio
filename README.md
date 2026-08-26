@@ -10,7 +10,7 @@ The goal is to translate complex datasets into clear, actionable insights that s
 
 ## Data Cleaning and Validation
 
-### 1. Cosmetic Sales Data Cleaning Project
+### 1. Cosmetic Sales Data Cleaning
 **Focus :** Turn an unreliable, inconsistent spreadsheet into a clean, consistent, analysis-ready dataset 
 
 A data cleaning project on a simulated 265-row sales dataset for a fictional aesthetic clinic chain with six outlets across Singapore. The raw data was intentionally messy — duplicate rows, inconsistent formatting, typos, and missing values — to mirror the kind of real-world data quality issues analysts deal with day to day.
