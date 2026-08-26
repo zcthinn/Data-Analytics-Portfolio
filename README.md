@@ -23,7 +23,7 @@ A data cleaning project on a simulated 265-row sales dataset for a fictional aes
 
 ## Business Intelligence & Dashboarding
 
-### 1. Retail Sales Performance & Profit Analytics
+### 2. Retail Sales Performance & Profit Analytics
 **Focus :** Sales analytics · Commercial analytics · Management reporting
 
 Analysed 9,994 retail transactions to identify revenue, profitability, discounting and customer-segment drivers. Built an executive Power BI dashboard and translated findings into actionable recommendations for improving profit performance.
@@ -34,7 +34,7 @@ Analysed 9,994 retail transactions to identify revenue, profitability, discounti
 
 ---
 
-### 2. Logistics Performance Analytics
+### 3. Logistics Performance Analytics
 
 **Focus :** Operations analytics · Logistics · KPI reporting
 
@@ -46,7 +46,7 @@ Analysed logistics operations to identify the drivers behind delivery delays, cu
 
 ---
 
-### 3. Hotel Booking Cancellation Risk & Business Impact
+### 4. Hotel Booking Cancellation Risk & Business Impact
 
 **Focus :** Hospitality analytics · Revenue analytics · Business reporting
 
@@ -61,7 +61,7 @@ Analysed hotel booking cancellations to understand revenue exposure, cancellatio
 
 ## SQL & Workforce Analytics
 
-### 4. Employee & Workforce Analytics
+### 5. Employee & Workforce Analytics
 
 **Focus :**  HR analytics · SQL analysis · Workforce reporting
 
@@ -75,7 +75,7 @@ Built a SQL-based workforce analysis examining organisational structure, compens
 
 ## Python Data Analysis
 
-### 5. Electronics Store Sales Analysis
+### 6. Electronics Store Sales Analysis
 
 **Focus :** Python analytics · Exploratory data analysis · Sales analytics
 
@@ -87,7 +87,7 @@ Analysed approximately 186K electronics transactions to identify monthly sales t
 
 ---
 
-### 6. Movies Data Analysis
+### 7. Movies Data Analysis
 **Focus :**  Python analytics · Exploratory analysis · Statistical analysis
 
 Performed large-scale exploratory analysis of movie budgets, revenue, profitability, ratings and genre performance to identify relationships between production investment and commercial outcomes.
