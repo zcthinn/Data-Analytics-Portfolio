@@ -8,6 +8,7 @@ I bring a background in software development, SCADA and manufacturing systems, a
 
 | Project | Tools | Headline result |
 |---|---|---|
+| [Opportunity Platform Analytics (internship)](https://github.com/zcthinn/opportunity-platform-analytics) | Excel | 5,733 raw records cleaned to 1,142 listings; interactive dashboard |
 | [Retail Sales & Profit](https://github.com/zcthinn/retail-sales-powerbi-dashboard) | Power BI, DAX | Discounts above 20% are loss-making overall |
 | [Logistics Performance](https://github.com/zcthinn/Logistics-Performance-Analytics) | Power BI, DAX | 21% of orders delayed; satisfaction falls from 4.50 to 2.94 |
 | [Workforce Analytics](https://github.com/zcthinn/Employee-Workforce-Analytics-SQL) | MySQL | Pay, gender balance and organisation structure analysed with SQL |
@@ -15,12 +16,25 @@ I bring a background in software development, SCADA and manufacturing systems, a
 | [Electronics Store Sales](https://github.com/zcthinn/Electronic-Store-Sales-Data-Analysis) | Python, pandas | $34.5M in 2019 sales, peaking in December |
 | [Cosmetic Sales Data Cleaning](https://github.com/zcthinn/cosmetic-sales-data-cleaning) | Google Sheets | 265 raw rows cleaned to 250 (simulated data) |
 | [Movies Analysis](https://github.com/zcthinn/Movies-Data-Analysis) | Python, pandas | Budget tracks revenue but not ROI (synthetic data) |
-
+ 
 Each project follows a business-focused workflow.
 The goal is to translate complex datasets into clear, actionable insights that support better business decisions.
 ![WorkFlow](workflow.png)
-
+ 
 # Projects
+ 
+## Internship Experience
+ 
+### Opportunity Platform Analytics
+**Focus :** Data cleaning · Dashboarding · Business recommendations
+ 
+Team project on a catalogue of opportunity listings. I cleaned the dataset, contributed to the exploratory analysis, developed the interactive dashboard and co-wrote the insights report.
+ 
+**Technical Skills :** Excel · Data Cleaning · Dashboard Design
+ 
+→ [View Project](https://github.com/zcthinn/opportunity-platform-analytics)
+ 
+---
 
 ## Data Cleaning and Validation
 
