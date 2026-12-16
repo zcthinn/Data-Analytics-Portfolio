@@ -133,6 +133,6 @@ My approach is to move beyond reporting surface-level metrics and identify the u
 
 # Connect With Me
 
-- **Certification:** [Microsoft PowerBI](https://lnkd.in/gxX8xmVR) ,[Google Data Analytics](https://www.credly.com/go/WMZuaeOq)
+- **Certification:** [Microsoft Certified: Power BI Data Analyst Associate](https://lnkd.in/gxX8xmVR) ,[Google Data Analytics](https://www.credly.com/go/WMZuaeOq)
 - **GitHub:** [@zcthinn](https://github.com/zcthinn)
 - **LinkedIn:** [Zar Chi Thinn](https://www.linkedin.com/in/zar-chi-thinn/)
