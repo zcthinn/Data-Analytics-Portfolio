@@ -10,7 +10,11 @@ I bring a background in software development, SCADA and manufacturing systems, a
 |---|---|---|
 | [Retail Sales & Profit](https://github.com/zcthinn/retail-sales-powerbi-dashboard) | Power BI, DAX | Discounts above 20% are loss-making overall |
 | [Logistics Performance](https://github.com/zcthinn/Logistics-Performance-Analytics) | Power BI, DAX | 21% of orders delayed; satisfaction falls from 4.50 to 2.94 |
-| [Workforce Analytics](https://github.com/zcthinn/Employee-Workforce-Analytics-SQL) | MySQL | CTEs, window functions, views and a stored procedure |
+| [Workforce Analytics](https://github.com/zcthinn/Employee-Workforce-Analytics-SQL) | MySQL | Pay, gender balance and organisation structure analysed with SQL |
+| [Hotel Cancellations](https://github.com/zcthinn/hotel-booking-cancellation-analysis) | Excel, HTML | 37% of bookings cancelled, about €15.1M in booking value |
+| [Electronics Store Sales](https://github.com/zcthinn/Electronic-Store-Sales-Data-Analysis) | Python, pandas | $34.5M in 2019 sales, peaking in December |
+| [Cosmetic Sales Data Cleaning](https://github.com/zcthinn/cosmetic-sales-data-cleaning) | Google Sheets | 265 raw rows cleaned to 250 (simulated data) |
+| [Movies Analysis](https://github.com/zcthinn/Movies-Data-Analysis) | Python, pandas | Budget tracks revenue but not ROI (synthetic data) |
 
 Each project follows a business-focused workflow.
 The goal is to translate complex datasets into clear, actionable insights that support better business decisions.
